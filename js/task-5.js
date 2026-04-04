@@ -5,12 +5,13 @@ function getRandomHexColor() {
 }
 
 const color = document.querySelector(".color");
-const changeColor = document.querySelector(".btn-change-color");
+const changeColor = document.querySelector(".change-color");
 const body = document.querySelector("body");
 
 changeColor.addEventListener("click", getColor);
 
 function getColor() {
-  color.textContent = getRandomHexColor();
-  body.style.backgroundColor = getRandomHexColor();
+  const randomColor = getRandomHexColor();
+  color.textContent = randomColor;
+  body.style.backgroundColor = randomColor;
 }

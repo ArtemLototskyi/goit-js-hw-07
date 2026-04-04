@@ -6,7 +6,7 @@ function formSubmit(event) {
     event.preventDefault();
     const elements = event.target.elements;
 
-    if (elements.email.value === "" || elements.password.value === "") {
+    if (elements.email.value.trim() === "" || elements.password.value.trim() === "") {
         return alert('All form fields must be filled in');
     }
     const data = {
